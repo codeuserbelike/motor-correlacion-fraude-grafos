@@ -1,0 +1,313 @@
+{
+  "bank_name": "Banco Andino Digital",
+  "dataset": {
+    "seed": 42,
+    "total_accounts": 420,
+    "total_transfers": 4500,
+    "total_volume_cop": 4436398046.1,
+    "suspicious_ground_truth_accounts": 23,
+    "reporting_threshold_cop": 10000000.0
+  },
+  "graph": {
+    "nodes_active": 406,
+    "num_components": 12,
+    "largest_component_size": 313,
+    "isolated_nodes": 0
+  },
+  "detections": {
+    "rings": [
+      {
+        "nodes": [
+          "CTA-10008",
+          "CTA-10009",
+          "CTA-10010",
+          "CTA-10011"
+        ],
+        "length": 4,
+        "total_volume_cop": 120715588.35,
+        "avg_amount_cop": 30178897.09,
+        "span_hours": 12.6,
+        "consistency_ratio": 0.9149,
+        "edges": [
+          {
+            "source": "CTA-10008",
+            "target": "CTA-10009",
+            "amount_cop": 31500000.0,
+            "timestamp": "2026-01-17T13:00:00"
+          },
+          {
+            "source": "CTA-10009",
+            "target": "CTA-10010",
+            "amount_cop": 30764662.15,
+            "timestamp": "2026-01-17T16:06:42.723760"
+          },
+          {
+            "source": "CTA-10010",
+            "target": "CTA-10011",
+            "amount_cop": 29631812.6,
+            "timestamp": "2026-01-17T21:57:53.120569"
+          },
+          {
+            "source": "CTA-10011",
+            "target": "CTA-10008",
+            "amount_cop": 28819113.6,
+            "timestamp": "2026-01-18T01:35:46.622041"
+          }
+        ],
+        "ring_id": "RING-DET-01"
+      },
+      {
+        "nodes": [
+          "CTA-10004",
+          "CTA-10005",
+          "CTA-10006",
+          "CTA-10007"
+        ],
+        "length": 4,
+        "total_volume_cop": 93192905.99,
+        "avg_amount_cop": 23298226.5,
+        "span_hours": 13.54,
+        "consistency_ratio": 0.938,
+        "edges": [
+          {
+            "source": "CTA-10004",
+            "target": "CTA-10005",
+            "amount_cop": 24000000.0,
+            "timestamp": "2026-01-11T12:00:00"
+          },
+          {
+            "source": "CTA-10005",
+            "target": "CTA-10006",
+            "amount_cop": 23707845.04,
+            "timestamp": "2026-01-11T15:33:24.811619"
+          },
+          {
+            "source": "CTA-10006",
+            "target": "CTA-10007",
+            "amount_cop": 22973576.58,
+            "timestamp": "2026-01-11T20:20:45.578359"
+          },
+          {
+            "source": "CTA-10007",
+            "target": "CTA-10004",
+            "amount_cop": 22511484.37,
+            "timestamp": "2026-01-12T01:32:40.639894"
+          }
+        ],
+        "ring_id": "RING-DET-02"
+      },
+      {
+        "nodes": [
+          "CTA-10012",
+          "CTA-10013",
+          "CTA-10014",
+          "CTA-10015",
+          "CTA-10016"
+        ],
+        "length": 5,
+        "total_volume_cop": 80670780.08,
+        "avg_amount_cop": 16134156.02,
+        "span_hours": 22.11,
+        "consistency_ratio": 0.9174,
+        "edges": [
+          {
+            "source": "CTA-10012",
+            "target": "CTA-10013",
+            "amount_cop": 16800000.0,
+            "timestamp": "2026-01-24T13:00:00"
+          },
+          {
+            "source": "CTA-10013",
+            "target": "CTA-10014",
+            "amount_cop": 16533397.9,
+            "timestamp": "2026-01-24T20:11:54.976190"
+          },
+          {
+            "source": "CTA-10014",
+            "target": "CTA-10015",
+            "amount_cop": 16261306.18,
+            "timestamp": "2026-01-25T01:18:06.558135"
+          },
+          {
+            "source": "CTA-10015",
+            "target": "CTA-10016",
+            "amount_cop": 15664098.65,
+            "timestamp": "2026-01-25T04:22:55.514035"
+          },
+          {
+            "source": "CTA-10016",
+            "target": "CTA-10012",
+            "amount_cop": 15411977.35,
+            "timestamp": "2026-01-25T11:06:52.257596"
+          }
+        ],
+        "ring_id": "RING-DET-03"
+      },
+      {
+        "nodes": [
+          "CTA-10001",
+          "CTA-10002",
+          "CTA-10003"
+        ],
+        "length": 3,
+        "total_volume_cop": 53910464.51,
+        "avg_amount_cop": 17970154.84,
+        "span_hours": 12.23,
+        "consistency_ratio": 0.9481,
+        "edges": [
+          {
+            "source": "CTA-10001",
+            "target": "CTA-10002",
+            "amount_cop": 18500000.0,
+            "timestamp": "2026-01-07T13:00:00"
+          },
+          {
+            "source": "CTA-10002",
+            "target": "CTA-10003",
+            "amount_cop": 17870875.49,
+            "timestamp": "2026-01-07T18:36:54.089069"
+          },
+          {
+            "source": "CTA-10003",
+            "target": "CTA-10001",
+            "amount_cop": 17539589.02,
+            "timestamp": "2026-01-08T01:14:00.906393"
+          }
+        ],
+        "ring_id": "RING-DET-04"
+      }
+    ],
+    "ring_accounts_count": 16,
+    "smurfing_hubs": [
+      {
+        "account_id": "CTA-10017",
+        "peak_senders": 12,
+        "peak_tx_count": 12,
+        "peak_total_cop": 108021866.57,
+        "avg_ratio_to_threshold": 0.9002,
+        "window_start": "2026-01-09T12:20:13.722076",
+        "window_end": "2026-01-10T03:48:54.362742"
+      },
+      {
+        "account_id": "CTA-10018",
+        "peak_senders": 11,
+        "peak_tx_count": 11,
+        "peak_total_cop": 98548588.86,
+        "avg_ratio_to_threshold": 0.8959,
+        "window_start": "2026-01-16T10:37:45.497034",
+        "window_end": "2026-01-17T03:28:40.699288"
+      },
+      {
+        "account_id": "CTA-10019",
+        "peak_senders": 9,
+        "peak_tx_count": 9,
+        "peak_total_cop": 81888913.28,
+        "avg_ratio_to_threshold": 0.9099,
+        "window_start": "2026-01-23T15:36:33.139243",
+        "window_end": "2026-01-24T06:05:07.025337"
+      }
+    ],
+    "smurfing_hubs_count": 3,
+    "mules": [
+      {
+        "account_id": "CTA-10021",
+        "in_count": 8,
+        "out_count": 8,
+        "unique_senders": 8,
+        "in_total_cop": 31588073.35,
+        "out_total_cop": 29415216.58,
+        "pass_through_ratio": 0.9312,
+        "median_dwell_hours": 1.67
+      },
+      {
+        "account_id": "CTA-10023",
+        "in_count": 6,
+        "out_count": 6,
+        "unique_senders": 6,
+        "in_total_cop": 28565894.68,
+        "out_total_cop": 26361118.45,
+        "pass_through_ratio": 0.9228,
+        "median_dwell_hours": 1.52
+      },
+      {
+        "account_id": "CTA-10020",
+        "in_count": 6,
+        "out_count": 6,
+        "unique_senders": 6,
+        "in_total_cop": 22062457.16,
+        "out_total_cop": 20717526.92,
+        "pass_through_ratio": 0.939,
+        "median_dwell_hours": 1.55
+      },
+      {
+        "account_id": "CTA-10022",
+        "in_count": 6,
+        "out_count": 6,
+        "unique_senders": 6,
+        "in_total_cop": 20990795.75,
+        "out_total_cop": 19783091.99,
+        "pass_through_ratio": 0.9425,
+        "median_dwell_hours": 1.44
+      }
+    ],
+    "mules_count": 4,
+    "total_flagged_accounts": 23
+  },
+  "risk_propagation": {
+    "damping": 0.65,
+    "iterations": 12,
+    "benign_mean_score": 11.46,
+    "benign_max_score": 65.0,
+    "suspicious_mean_score": 100.0,
+    "high_risk_accounts_ge_50": 93
+  },
+  "evaluation": {
+    "overall": {
+      "tp": 23,
+      "fp": 0,
+      "fn": 0,
+      "tn": 397,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "fpr": 0.0
+    },
+    "by_typology": {
+      "ring_layering": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "tn": 404,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "fpr": 0.0
+      },
+      "smurfing_fan_in": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 417,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "fpr": 0.0
+      },
+      "mule_passthrough": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 416,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "fpr": 0.0
+      }
+    },
+    "benign_edge_cases": {
+      "total": 5,
+      "false_positives": 0,
+      "flagged_ids": []
+    }
+  }
+}
